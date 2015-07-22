@@ -35,7 +35,7 @@ Networking happens in layers.
 
 So our interfaces file deals with a few different interfaces and generally the file layout is divided into stanzas (like in poetry), one for each respective interfaces. So the first line of each stanza is dealing with the [Link Layer](https://en.wikipedia.org/wiki/Link_layer) which is the internet layer.
 
-##The Link Layer
+###The Link Layer
 
 ```auto lo```
 auto means start at bootup. So this starts an interface called loopback. 
@@ -48,7 +48,7 @@ This can also be written as:
 ```allow-hotplug interface``` 
 Start the interface when a "hotplug" event is detected. In the real world, this is used in the same situations as auto but the difference is that it will wait for an event like "being detected by udev hotplug api" or "cable linked". [See this tutorial](http://unix.stackexchange.com/questions/128439/good-detailed-explanation-of-etc-network-interfaces-syntax)
 
-##Layer 3
+###Layer 3
 If you don't know about networking layers have [a read of this](https://en.wikipedia.org/wiki/Network_layer). The second line of our stanzas deal with layer 3. 
 These lines are defined by a suffix of a defined interface (iface stands for <Interface_family>). Basically the iface eth0 creates a stanza called eth0 on an Ethernet device. iface wlan0 is for the wireless interface. iface ppp0 should create a point-to-point interface and so on. The next word is inet that defines 
 
