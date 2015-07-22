@@ -22,18 +22,18 @@ The interfaces file is located in /etc/networks/interfaces and to open it you sh
 ```
 sudo nano /etc/networks/interfaces
 ```
-If you get a blank file, check your path as you've probably screwed up spelling this path. You should expect some text in this file.
+If you get a blank file, check your path as you've probably screwed up spelling. You should expect some text in this file.
 The etc folder in linux is where host-specific system configuration files are stored. In this folder is networks where static information about network names is stored. 
 
-As you may have guessed, the interfaces file is where all the info is stored on how our Pi can talk to the outside world for eg. via a wireless connection (wlan0), via ethernet (eth0), via something called a bridge (br0) etc. The pi will configure these interfaces up depending on what is in this file (among other things).
+As you may have guessed, the interface file is where all the info is stored on how our Pi can connect to the outside world for eg. via a wireless connection (wlan0), via ethernet (eth0), via something called a bridge (br0) etc. The pi will configure these interfaces up depending on what is in this file (among other things).
 
 If you have set up your wireless network connection, your interfaces file will look like this with your own wifi network name and password:
 ![](https://github.com/tegacodes/eccentricWifi/blob/master/assets/interfaces1.png)
 
 So what does this all mean? Let's start from the start.
-Networking happens in layers. If you don't know about this have [a read of this](https://en.wikipedia.org/wiki/Network_layer). 
+Networking happens in layers. 
 
-So our interfaces file deals with a few different interfaces and generally the file layout is divided into stanzas each dealing with the respective interfaces. So the first line of each stanza is dealing with the [Link Layer](https://en.wikipedia.org/wiki/Link_layer) which is the internet layer.
+So our interfaces file deals with a few different interfaces and generally the file layout is divided into stanzas (like in poetry), one for each respective interfaces. So the first line of each stanza is dealing with the [Link Layer](https://en.wikipedia.org/wiki/Link_layer) which is the internet layer.
 
 ##The Link Layer
 
@@ -47,6 +47,10 @@ This can also be written as:
 
 ```allow-hotplug interface``` 
 Start the interface when a "hotplug" event is detected. In the real world, this is used in the same situations as auto but the difference is that it will wait for an event like "being detected by udev hotplug api" or "cable linked". [See this tutorial](http://unix.stackexchange.com/questions/128439/good-detailed-explanation-of-etc-network-interfaces-syntax)
+
+##Layer 3
+If you don't know about networking layers have [a read of this](https://en.wikipedia.org/wiki/Network_layer). The second line of our stanzas deal with layer 3. 
+These lines are defined by a suffix of a defined interface (iface stands for <Interface_family>). Basically the iface eth0 creates a stanza called eth0 on an Ethernet device. iface wlan0 is for the wireless interface. iface ppp0 should create a point-to-point interface and so on. The next word is inet that defines 
 
 
 The lo refers to the loopback network interface. According to stack overflow this "The loopback networking interface is a virtual network device implemented entirely in software. All traffic sent to it "loops back" and just targets services on your local machine." 
