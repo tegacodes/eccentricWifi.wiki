@@ -17,8 +17,18 @@ Then there are 3 things to set up.
 2) DHCP 
 3) 
 
-## The Interfaces file
+## The Interfaces File
+* The interfaces file is located in /etc/networks/interfaces and to open it you should enter:
+```
+sudo nano /etc/networks/interfaces
+```
+If you get a blank file, check your path as you've probably screwed it up. You should expect some text in this file.
+The etc folder in linux is where host-specific system configuration files are stored. In this folder is the folder called networks where static information about network names is stored. 
 
+As you may have guessed, the interfaces file is where all the info is stored on how our Pi can talk to the outside world for eg. via a wireless connection (wlan0), via ethernet (eth0), via something called a bridge (br0) etc. The pi will bring these interfaces up at start up depending on what is in this file (among other things).
+
+If you have set up your wireless network connection, your interfaces file will look like this:
+![](XXXX)
 
 
 ## Extra tips and notes for troubleshooting
@@ -27,6 +37,3 @@ Then there are 3 things to set up.
 ## Linux Help
 * [This really boring looking document](http://www.pathname.com/fhs/pub/fhs-2.3.pdf) is great for learning about file structure, so where the files are and where they should go. 
 
-    Status API Training Shop Blog About Help 
-
-    © 2015 GitHub, Inc. Terms Privacy Security Contact 
