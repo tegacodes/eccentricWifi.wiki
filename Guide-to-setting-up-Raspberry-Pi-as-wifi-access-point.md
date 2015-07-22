@@ -27,7 +27,7 @@ The etc folder in linux is where host-specific system configuration files are st
 
 As you may have guessed, the interfaces file is where all the info is stored on how our Pi can talk to the outside world for eg. via a wireless connection (wlan0), via ethernet (eth0), via something called a bridge (br0) etc. The pi will bring these interfaces up at start up depending on what is in this file (among other things).
 
-If you have set up your wireless network connection, your interfaces file will look like this:
+If you have set up your wireless network connection, your interfaces file will look like this with your own wifi network name and password:
 ![](https://github.com/tegacodes/eccentricWifi/blob/master/assets/interfaces1.png)
 
 
