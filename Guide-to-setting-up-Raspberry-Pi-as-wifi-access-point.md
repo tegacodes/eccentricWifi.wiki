@@ -35,5 +35,6 @@ If you have set up your wireless network connection, your interfaces file will l
 * Get the recommended antenna - there seems to be a whole world of trouble getting linux to read the drivers for other wifi units. It also means you have to go on all sorts of adventures trying to find the right XX to support it. I've never solved this problem and know lots of smart people who also have not, so enlighten me as to why this is such a pain or stick to the one mentioned.
 
 ## Linux Help
+* [This is a fabulous presentation on Unix/Linux for noobs.](https://docs.google.com/presentation/d/1TwPjjbmEnmWpIubbhDqdlkzG_B5ONhECBJyJfsR7Uag/edit#slide=id.g2f21ed86_0_16)
 * [This really boring looking document](http://www.pathname.com/fhs/pub/fhs-2.3.pdf) is great for learning about file structure, so where the files are and where they should go. 
 
