@@ -1,4 +1,4 @@
-#Guide to setting up Raspberry Pi as wifi router
+#Guide to setting up RPi as Wifi router
 
 ## Before you start:
 What do you need?
@@ -28,11 +28,11 @@ The etc folder in linux is where host-specific system configuration files are st
 As you may have guessed, the interfaces file is where all the info is stored on how our Pi can talk to the outside world for eg. via a wireless connection (wlan0), via ethernet (eth0), via something called a bridge (br0) etc. The pi will bring these interfaces up at start up depending on what is in this file (among other things).
 
 If you have set up your wireless network connection, your interfaces file will look like this:
-![](XXXX)
+![](https://github.com/tegacodes/eccentricWifi/blob/master/assets/interfaces1.png)
 
 
 ## Extra tips and notes for troubleshooting
-* Get the recommended antennae - there seems to be a whole world of trouble getting linux to read the drivers for other wifi units. It also means you have to go on all sorts of adventures trying to find the right XX to support it. I've never solved this problem and know lots of smart people who also have not, so enlighten me as to why this is such a pain or stick to the one mentioned.
+* Get the recommended antenna - there seems to be a whole world of trouble getting linux to read the drivers for other wifi units. It also means you have to go on all sorts of adventures trying to find the right XX to support it. I've never solved this problem and know lots of smart people who also have not, so enlighten me as to why this is such a pain or stick to the one mentioned.
 
 ## Linux Help
 * [This really boring looking document](http://www.pathname.com/fhs/pub/fhs-2.3.pdf) is great for learning about file structure, so where the files are and where they should go. 
