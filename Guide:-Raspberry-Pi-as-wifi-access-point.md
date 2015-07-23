@@ -12,14 +12,14 @@ What do you need?
 
 ## Big pic overview -> how are we going to do this?
 
-Then there are 3 things to set up.
+Then there are many things to set up.
 1) Interfaces file  
 2) Setup DHCP Server   
-3) Setup static wlan0 IP address (if you haven't already)
-4) Configure Access Point
-5) Configure Network Address Translation
-6) Check and fix hostapd
-7) Connect and check
+3) Setup static wlan0 IP address (if you haven't already)  
+4) Configure Access Point  
+5) Configure Network Address Translation  
+6) Check and fix hostapd  
+7) Connect and check  
 
 ## Update your software
 ```sudo apt-get update```
