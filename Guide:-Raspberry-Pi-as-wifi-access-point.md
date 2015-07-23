@@ -86,7 +86,7 @@ Common options inside an interface stanza:
 ```wpa-psk``` – Wireless: Set a hexadecimal encoded PSK for your SSID.
 
 
-You can find more good examples of network configuration (here)[https://wiki.debian.org/NetworkConfiguration].
+You can find more good examples of network configuration [here](https://wiki.debian.org/NetworkConfiguration).
 
 ## Extra tips and notes for troubleshooting
 * Get the recommended antenna - there seems to be a whole world of trouble getting linux to read the drivers for other wifi units. It also means you have to go on all sorts of adventures trying to find the right XX to support it. I've never solved this problem and know lots of smart people who also have not, so enlighten me as to why this is such a pain or stick to the one mentioned.
