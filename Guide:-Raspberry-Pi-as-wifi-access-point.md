@@ -43,7 +43,7 @@ auto means start at bootup. So this starts an interface called loopback.
 ```auto eth0``` starts the ethernet interface at bootup.
 
 This can also be written as:
-```allow-auto ,i.interface name</i>``` 
+```allow-auto interface_name``` 
 
 ```allow-hotplug interface``` 
 Similarly starts the interface when a "hotplug" event is detected. In the real world, this is used in the same situations as auto but the difference is that it will wait for an event like "being detected by udev hotplug api" or "cable linked". [See this tutorial](http://unix.stackexchange.com/questions/128439/good-detailed-explanation-of-etc-network-interfaces-syntax)
@@ -68,9 +68,25 @@ So in our example, we have a few of these lines:
 The lo refers to the loopback network interface. According to stack overflow this "The loopback networking interface is a virtual network device implemented entirely in software. All traffic sent to it "loops back" and just targets services on your local machine." 
 Sounds like we need this so lets keep it in there. 
 
+Here are some very useful definitions of terms that I've taken from (this post)[http://unix.stackexchange.com/questions/128439/good-detailed-explanation-of-etc-network-interfaces-syntax]:
+
+Common options inside an interface stanza:
+
+```address``` – IP address for a static IP configured interface
+```netmask``` – netmask
+```gateway``` – The default gateway of a server. Be careful to use only one of this guy.
+```vlan-raw-device``` – On a VLAN interface, defines its "father".
+```bridge_ports``` – On a bridge interface, define its members.
+```down``` – Use the following command to down the interface instead of ifdown.
+```post-down``` – Actions taken right after the interface is down.
+```pre-up``` – Actions before the interface is up.
+```up``` – Use the following command to up the interface instead of ifup.
+```dns-nameservers``` – IP addresses of nameservers. Requires the resolvconf package. It’s a way to concentrate all the information in /etc/network/interfaces instead of using /etc/resolv.conf for DNS-related configurations. Do not edit the resolv.conf configuration file manually as it will be dynamically changed by programs in the system.
+```wpa-ssid``` – Wireless: Set a wireless WPA SSID.
+```wpa-psk``` – Wireless: Set a hexadecimal encoded PSK for your SSID.
 
 
-
+You can find more good examples of network configuration (here)[https://wiki.debian.org/NetworkConfiguration].
 
 ## Extra tips and notes for troubleshooting
 * Get the recommended antenna - there seems to be a whole world of trouble getting linux to read the drivers for other wifi units. It also means you have to go on all sorts of adventures trying to find the right XX to support it. I've never solved this problem and know lots of smart people who also have not, so enlighten me as to why this is such a pain or stick to the one mentioned.
