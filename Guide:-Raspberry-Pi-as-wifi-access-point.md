@@ -14,8 +14,16 @@ What do you need?
 
 Then there are 3 things to set up.
 1) Interfaces file  
-2) DHCP   
-3)   
+2) Setup DHCP Server   
+3) Setup static wlan0 IP address (if you haven't already)
+4) Configure Access Point
+5) Configure Network Address Translation
+6) Check and fix hostapd
+7) Connect and check
+
+## Update your software
+```sudo apt-get update```
+```sudo apt-get install hostapd isc-dhcp-server ```
 
 ## The Interfaces File
 The interfaces file is located in /etc/networks/interfaces and to open it you should enter:
@@ -30,7 +38,11 @@ As you may have guessed, the interface file is where all the info is stored on h
 If you have set up your wireless network connection, your interfaces file will look like this with your own wifi network name and password:
 ![](https://github.com/tegacodes/eccentricWifi/blob/master/assets/interfaces1.png)
 
-For what this all means? Go here.
+For what this all means? [Go here.](https://github.com/tegacodes/eccentricWifi/wiki/Interfaces-File)
+
+
+
+
 
 
 ## Extra tips and notes for troubleshooting
