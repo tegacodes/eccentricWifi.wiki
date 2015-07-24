@@ -17,20 +17,20 @@ Similarly starts the interface when a "hotplug" event is detected. In the real w
 
 ###Layer 3
 If you don't know about networking layers have [a read of this](https://en.wikipedia.org/wiki/Network_layer). The second line of our stanzas deal with layer 3. 
-The second line is defined by a suffix of a defined interface (iface stands for <Interface_family>). Basically the iface eth0 creates a stanza called eth0 on an Ethernet device. iface wlan0 is for the wireless interface. iface ppp0 should create a point-to-point interface and so on. 
+The second line is defined by a suffix of a defined interface (iface stands for <Interface_family>). Basically the iface eth0 creates a stanza called eth0 on an Ethernet device. iface wlan0 is for the wireless interface. iface ppp0 should create a point-to-point interface and so on.   
 
-The next word ```inet``` defines different ways to acquire addresses like ```inet wvdial``` that will forward the configuration of this interface to wvdialconf script. ```inet``` or ```inet6``` will define the version of the IP protocol that will be used and the way this address will be configured (static, dhcp, scripts...).
+The next word ```inet``` defines different ways to acquire addresses like ```inet wvdial``` that will forward the configuration of this interface to wvdialconf script. ```inet``` or ```inet6``` will define the version of the IP protocol that will be used and the way this address will be configured (static, dhcp, scripts...).  
 
-Options on Ethernet interfaces:
-```inet static``` – Defines a static IP address.
-```inet manual``` – Does not define an IP address for an interface. Generally used by interfaces that are bridge or aggregation members, or have a VLAN device configured on them.
-```inet dhcp``` – Acquire IP address through DHCP protocol.
-```inet6 static``` – Defines a static IPv6 address.
+Options on Ethernet interfaces:  
+```inet static``` – Defines a static IP address.  
+```inet manual``` – Does not define an IP address for an interface. Generally used by interfaces that are bridge or aggregation members, or have a VLAN device configured on them.  
+```inet dhcp``` – Acquire IP address through DHCP protocol.  
+```inet6 static``` – Defines a static IPv6 address.  
 
-So in our example, we have a few of these lines:
-```iface lo inet loopback``` (interface loopback where the address is configured by the loopback)
-```iface eth0 inet dhcp``` (interface ethernet where the address is configured by dhcp)
-```iface wlan0 inet dhcp``` (interface wireless where the address is configured by dhcp)
+So in our example, we have a few of these lines:  
+```iface lo inet loopback``` (interface loopback where the address is configured by the loopback)  
+```iface eth0 inet dhcp``` (interface ethernet where the address is configured by dhcp)  
+```iface wlan0 inet dhcp``` (interface wireless where the address is configured by dhcp)  
 
 The lo refers to the loopback network interface. According to stack overflow this "The loopback networking interface is a virtual network device implemented entirely in software. All traffic sent to it "loops back" and just targets services on your local machine." 
 Sounds like we need this so lets keep it in there. 
