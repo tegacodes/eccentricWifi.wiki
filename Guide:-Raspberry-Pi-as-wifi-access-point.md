@@ -28,7 +28,7 @@ Then there are many things to set up.
 ## The Interfaces File
 The interfaces file is located in /etc/networks/interfaces and to open it you should enter:
 ```
-sudo nano /etc/networks/interfaces
+sudo nano /etc/network/interfaces
 ```
 If you get a blank file, check your path as you've probably screwed up the spelling. You should expect some text in this file.
 The etc folder in linux is where host-specific system configuration files are stored. In this folder is networks where static information about network names is stored. 
