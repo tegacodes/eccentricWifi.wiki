@@ -12,8 +12,8 @@ What do you need?
 
 ## Big pic overview -> how are we going to do this?
 
-Then there are many things to set up.
-1) Interfaces file  
+Then there are many things to set up.  
+1) Interfaces file    
 2) Setup DHCP Server   
 3) Setup static wlan0 IP address (if you haven't already)  
 4) Configure Access Point  
